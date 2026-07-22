@@ -1,0 +1,61 @@
+﻿# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.egg
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+node_modules/
+dist/
+.dist/
+.vite/
+
+# ── Environment / Secrets ─────────────────────────────────────────────────────
+.env
+*.env
+!.env.example
+
+# ── Runtime alert/context data (not source — cleared before demo) ─────────────
+backend/data/context/
+backend/data/orchestrator/
+backend/data/explanations/
+backend/data/digital_twin/
+backend/data/metrics/
+ml-lab/data/explanations/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+uvicorn_out.log
+uvicorn_err.log
+session_log.txt
+
+# ── ML artifacts — old experiment runs (only latest run is committed) ──────────
+ml-lab/runs/run-2026071*/
+ml-lab/models/registry/run-2026071*/
+
+# ── Docker artifacts ──────────────────────────────────────────────────────────
+*.tar
+.secrets.baseline
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Video / Large media ───────────────────────────────────────────────────────
+*.mp4
+*.mov
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
