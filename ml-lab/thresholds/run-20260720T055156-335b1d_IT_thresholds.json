@@ -1,0 +1,51 @@
+{
+  "run_id": "run-20260720T055156-335b1d",
+  "entity_type": "IT",
+  "target_percentile": 95,
+  "cold_start_min_events": 30,
+  "type_level_fallback": 0.041666666666666664,
+  "per_entity_count": 4,
+  "cold_start_count": 4,
+  "entity_thresholds": {
+    "entity_type='user_host' entity_id='svc-db::hospital-server-01'": {
+      "threshold": 0.041666666666666664,
+      "method": "cold_start_fallback",
+      "n_scored": 29
+    },
+    "entity_type='user_host' entity_id='svc-iis::hospital-server-01'": {
+      "threshold": 0.9705882352941176,
+      "method": "per_entity",
+      "n_scored": 41
+    },
+    "entity_type='user_host' entity_id='scada::plc-01'": {
+      "threshold": 0.041666666666666664,
+      "method": "per_entity",
+      "n_scored": 40
+    },
+    "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'": {
+      "threshold": 0.041666666666666664,
+      "method": "cold_start_fallback",
+      "n_scored": 23
+    },
+    "entity_type='user_host' entity_id='system::dc-01'": {
+      "threshold": 0.041666666666666664,
+      "method": "per_entity",
+      "n_scored": 58
+    },
+    "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'": {
+      "threshold": 0.041666666666666664,
+      "method": "per_entity",
+      "n_scored": 30
+    },
+    "entity_type='user_host' entity_id='attacker::hospital-server-01'": {
+      "threshold": 0.041666666666666664,
+      "method": "cold_start_fallback",
+      "n_scored": 4
+    },
+    "entity_type='user_host' entity_id='attacker::hospital-server-02'": {
+      "threshold": 0.041666666666666664,
+      "method": "cold_start_fallback",
+      "n_scored": 9
+    }
+  }
+}

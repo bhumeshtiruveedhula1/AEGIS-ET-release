@@ -1,0 +1,3756 @@
+{
+  "run_id": "run-20260720T055156-335b1d",
+  "entity_type": "IT",
+  "seed_calibration": 42,
+  "seed_evaluation": 1337,
+  "calibration_count": 234,
+  "evaluation_count": 234,
+  "calibration_attack_count": 34,
+  "evaluation_attack_count": 34,
+  "records": [
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05444418193689338,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07413708511396294,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0009977959666193081,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.015109901068520837,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06270656287709686,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05781531291986575,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.049764177799616616,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.026390703078750688,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.054912870785305046,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.01660005208413362,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.053767584826835746,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.046281332919572926,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03917593265979402,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.040803353419235244,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04163548594886879,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.026390703078750688,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04839076359846817,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.030073667382850888,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0555272896094785,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.007868414767056464,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.017755523000480222,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03778151596518653,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03764860026991934,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.046984348784783414,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.00404377068147288,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08280154327860417,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03296635010396143,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06105973045122348,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07450548141047253,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.004584549243790703,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03943844542847974,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10338889345396884,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.048566527188838804,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.060403330017612,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03372084124632657,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09871926209699322,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09268191058718989,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.018363460228280393,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09640717278924299,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04012847541473985,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07007363072871942,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04280656483388601,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10128786258950695,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06352636350742269,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.031809949371033985,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0481533886465928,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07707847972056048,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.051556457693620494,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09520237830867706,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06142436018785835,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.013539260010762666,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03399824479836433,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04323465621275879,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.02941448738261443,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.00525072328578069,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08392979380799104,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03371338410469593,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09249143101730378,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.048364199355096615,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.02982728024283776,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03631963893712853,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07553162628252663,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05100537180005715,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.061634940324222565,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.04484430471902068,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10225922977193447,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.021123543662203592,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.054557312889565446,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04976812812729048,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08396106758567534,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05335113666257041,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.03714759639114984,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.02902756015065644,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06529527564351867,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.051674398128235155,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04986180469017898,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08539830533196274,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.11033074939336285,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.002523040440342794,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10111802737909886,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08528913113611514,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06530602040321204,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06828329750291395,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08972917728702778,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.00853037224782005,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06489584612654298,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04222080141807727,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07521684967818881,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.026179577874054005,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04669446715304815,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06541564242157727,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07606039202809495,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05575534132946758,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.024685085252393657,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04882364788053195,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.003161306860472668,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.014743656424219043,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.028626709425643826,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06592537291292255,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.041019920934243004,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04987467530713352,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06008216843681913,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05035164360700728,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07519563115772504,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06574068618985834,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04051706189423032,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.013090330306038234,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.059660429798574666,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.0020078311349689404,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0007741204968215731,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05179713671916775,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04007929619763051,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.04759105407763076,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08765559894604869,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.042503422420644976,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04684651702299081,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.060667046183822904,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.02979790478438693,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07536356391526822,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10036112790995505,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08275460344465774,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03995841507252773,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.021294451945822468,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10470405215827122,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.013295555204125842,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06925823057483893,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05572651804572948,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.028369491721529916,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.04068336884873025,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04001269984828948,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06113355639858764,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09662223806909886,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.060403330017612,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.007258798495336727,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06025049190486398,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.009380578245884008,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08551985675250029,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06377920641859314,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10116844005074943,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07714774387819062,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.008765682574041755,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05699482791420918,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10446813396375931,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08503480684328735,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07865456438026652,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.021089483052783242,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.01985736179908304,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.018347103145898824,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0677164381430519,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0652974139628919,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.024752191192054074,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.011491368514834566,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09010471493548838,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05653176187211173,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0408326047338512,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04585263398394923,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04376598768611839,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0689729053545377,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0708203549962339,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04429281231230553,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06833424423638218,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03335207315533051,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08039412927997136,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.060542183127205496,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05544416127250407,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0810522180492168,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.048846594595585935,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03773897524739778,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.02982728024283776,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.024685085252393657,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0479307113638181,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.054912870785305046,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0641353345060588,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.104012361973229,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.047709573371750524,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.032239537863699486,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08402020983711311,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09269371846726082,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07114601001976195,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04320632320527962,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.008647339061068848,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06982158817901746,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09520237830867706,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.028716226559602598,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0408326047338512,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.013383158224182123,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.049238855939905624,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0764924936723162,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04158496986920257,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07347751333681835,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07338246758861372,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.026390703078750688,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.054745250322154715,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04137391913062938,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.08911071866727571,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08863027813007063,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.009564524705055977,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07886287463776304,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.053856817016127545,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.018414727340302806,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": 0.003193429974250206,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "command_execution_powershell",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "command_execution_powershell",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "command_execution_powershell",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "command_execution_powershell",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-01'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 42,
+      "split": "calibration"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.056139888656342674,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06733072558761333,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.01132625516400787,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.039029550007223524,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.046984348784783414,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04085304545283175,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0700036983779378,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0035094284012315846,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03725936659384854,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04007929619763051,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07413708511396294,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.026804633182626714,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06514903266215227,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06539301936196923,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06160492285131314,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0009977959666193081,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05532359014407873,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04429281231230553,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04458645225309621,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05409471354008122,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0739519797738945,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09348758395040035,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.024082243224231026,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08801427074498763,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.045786109276466536,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.008690140992856366,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10627385264154954,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07224151064521228,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.01537417149845044,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.066321713288998,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07953777098154668,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09086957870160356,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06007136951490977,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07606319868247241,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.056581530332147745,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07386833152412298,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0340735126732894,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.0312101955237164,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.0020665747601426032,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05728864947352019,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.041613416154524296,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.045123624166225174,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04192174149155092,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.021574638130775425,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05942916741121551,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.013081151536378233,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.031197903762086532,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.046281332919572926,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08543443385461702,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06892683173310238,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09463066801037456,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08559475327801552,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09490054194398989,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.006756189405364155,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07719155924146148,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10446813396375931,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06835934847788988,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05304093560349221,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.07175834527951974,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.028907664571168556,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.034007899030521926,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07468983272775487,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.011284520720221347,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.022677211485319426,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05393146342688426,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05108777652598362,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.026179577874054005,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07284129078395035,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04890946785299477,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07887279509671136,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.038015479149108855,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05367904151497482,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06882604750781995,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03898197119786084,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0625646677035736,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04172023734880015,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06371138061048842,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.01674532139119378,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0786281054546712,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08713027465861078,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.014685202670516984,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09835771122012338,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0267893059803882,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07109303862567257,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.012274305784987005,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06950589831774961,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0552653047886289,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06878454015101598,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07839242399700769,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06883318370894093,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0786281054546712,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05648207134994376,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.014229996257986821,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06976614746309823,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06732182491780525,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.022017630906777774,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05360519446433287,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06787945168132614,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06336059847357867,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06821067484282833,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06499956331565615,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.015228278284387553,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.056428208508725874,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.055841151704664194,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03329438697291287,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09671536452347274,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05473213785919995,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.02615198754175352,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05260273776226709,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05656232898718361,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.02982728024283776,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.031809949371033985,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06732182491780525,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.041947713999600844,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.044583831770925286,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04969018636065936,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.028626709425643826,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04051706189423032,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.038015479149108855,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.005083057796864798,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.051357363437393166,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0691311774662467,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.01674532139119378,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.053858073216528024,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.018363460228280393,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06197744772393088,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06547282071430471,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.039029550007223524,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.034507524325016914,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.028551342342966524,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08490617360600944,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.011491368514834566,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09133276998171014,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.039624291454840255,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.050913559673533615,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05435924994767927,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0892717841410009,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03969593208710864,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0479307113638181,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05393146342688426,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.017160694679638544,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.021915447396775867,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04458645225309621,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.10932348113880208,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0644676471172766,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04176734144204286,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07756482519937263,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04443049934771459,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06008216843681913,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0447169188390506,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03937468517686926,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.018153121772433112,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.054070343105869334,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.054070343105869334,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06489070653927581,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04882364788053195,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05065249587536558,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05171517242906709,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06592385945239332,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08617124237438406,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03817399946866096,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0640933904335943,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05344500668372054,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0009977959666193081,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.011879144615515758,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.023067949114391362,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.018538344355017444,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07102864484482307,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0815522942077026,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.09811846187971429,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.054912870785305046,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04452559592546579,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.034007899030521926,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08770859069952841,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.009783697892691179,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.0008077996510723606,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.06147795671665679,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.046984348784783414,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.001691486549266541,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.060667046183822904,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0360636511714465,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": -0.03514194991848607,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03203377015343245,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.029680061870457797,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\nurse01::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07783021395959216,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05003938172420053,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.027252133359974562,
+      "entity_key": "entity_type='user_host' entity_id='system::dc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.060967770002229194,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.053392085005900536,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.03470692155598354,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.021317593618339736,
+      "entity_key": "entity_type='user_host' entity_id='scada::plc-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07421062336845347,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.01505762167282576,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.05444248968497356,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.04181925898847383,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.08717770856411555,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.046522242184307894,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07118716363529826,
+      "entity_key": "entity_type='user_host' entity_id='svc-db::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.0845133567429655,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "normal",
+      "label": 0,
+      "raw_score": 0.07857802572364686,
+      "entity_key": "entity_type='user_host' entity_id='corp\\\\\\\\admin::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": 0.003193429974250206,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "brute_force_auth",
+      "label": 1,
+      "raw_score": -0.06623951836776854,
+      "entity_key": "entity_type='user_host' entity_id='svc-iis::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "command_execution_powershell",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "command_execution_powershell",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "command_execution_powershell",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "command_execution_powershell",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-01'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 1337,
+      "split": "evaluation"
+    },
+    {
+      "scenario": "lateral_movement_smb",
+      "label": 1,
+      "raw_score": -0.053090663446854425,
+      "entity_key": "entity_type='user_host' entity_id='attacker::hospital-server-02'",
+      "seed": 1337,
+      "split": "evaluation"
+    }
+  ]
+}

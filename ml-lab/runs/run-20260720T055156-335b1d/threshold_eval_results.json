@@ -1,0 +1,39 @@
+{
+  "run_id": "run-20260720T055156-335b1d",
+  "entity_type": "IT",
+  "measured_at": "2026-07-20T07:48:56.643495+00:00",
+  "all_passed": true,
+  "verdict": "PASS \u2014 implementation requires no changes",
+  "criteria": [
+    {
+      "name": "Per-entity threshold behaviour",
+      "passed": true,
+      "finding": "4 entities have per-entity thresholds with 2 distinct values: [0.0416666667, 0.9705882353]",
+      "evidence": "thresholds/run-20260720T055156-335b1d_IT_thresholds.json \u2014 entity_thresholds[method=per_entity]"
+    },
+    {
+      "name": "Cold-start threshold behaviour",
+      "passed": true,
+      "finding": "4 cold-start entities. All use type_level_fallback (0.041667): True. All below min_events=30: True. Entities: [(\"entity_type='user_host' entity_id='svc-db::hospital-server-01'\", 29), (\"entity_type='user_host' entity_id='corp\\\\\\\\\\\\\\\\admin::hospital-server-01'\", 23), (\"entity_type='user_host' entity_id='attacker::hospital-server-01'\", 4), (\"entity_type='user_host' entity_id='attacker::hospital-server-02'\", 9)]",
+      "evidence": "thresholds/run-20260720T055156-335b1d_IT_thresholds.json \u2014 entity_thresholds[method=cold_start_fallback]; compute_ecdf.py:186 (thresh = type_fallback when n < min_events)"
+    },
+    {
+      "name": "Threshold fallback for unseen entity",
+      "passed": true,
+      "finding": "Unseen entity fallback: 0.041667 (expected 0.041667, match=True). Per-entity lookup: True. Cold-start lookup: True.",
+      "evidence": "compute_ecdf.py:75-80 (get_threshold returns type_level_fallback if entity_key not in dict)"
+    },
+    {
+      "name": "Threshold persistence round-trip",
+      "passed": true,
+      "finding": "Round-trip: lossless. All values match exactly.",
+      "evidence": "compute_ecdf.py:229-264 (save_thresholds/load_thresholds)"
+    },
+    {
+      "name": "FPR vs 5% project target",
+      "passed": true,
+      "finding": "Mean FPR across 12 scenarios: 0.0% (target < 5%). All below target: True. Per-scenario: brute_force_auth: fpr=0.0%; patient_brute_force_auth: fpr=0.0%; command_execution_powershell: fpr=0.0%; lateral_movement_smb: fpr=0.0%; credential_stuffing: fpr=0.0%; privilege_escalation_token: fpr=0.0%; persistence_scheduled_task: fpr=0.0%; network_discovery_scan: fpr=0.0%; data_exfiltration_http: fpr=0.0%; full_kill_chain_it: fpr=0.0%; brute_force_auth_cold_start: fpr=0.0%; command_execution_cold_start: fpr=0.0%",
+      "evidence": "raw_metrics.json \u2014 scenarios[].fpr"
+    }
+  ]
+}

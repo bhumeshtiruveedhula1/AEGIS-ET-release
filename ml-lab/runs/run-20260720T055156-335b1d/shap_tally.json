@@ -1,0 +1,15 @@
+{
+  "run_id": "run-20260720T055156-335b1d",
+  "entity_type": "IT",
+  "total_alerts": 330,
+  "feature_counts": {
+    "entity_auth_failure_count": 328,
+    "result_is_failure": 170,
+    "auth_unexpected_failure": 170,
+    "event_type_frequency_rank": 158,
+    "day_of_week": 158,
+    "day_baseline_frequency": 2,
+    "hour_baseline_frequency": 2,
+    "hour_relative_frequency": 2
+  }
+}
