@@ -1,0 +1,56 @@
+﻿# Python virtualenv — never needed in Docker (requirements.txt is used)
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Development artifacts
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Docs
+docs/
+*.md
+!requirements.txt
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Local scripts (not needed in container)
+a1_*.py
+a3_*.py
+cross_machine_*.py
+live_test_*.py
+check_*.py
+probe_*.py
+score_*.py
+fire_*.py
+why_*.py
+r3_*.py
+inspect_*.py
+phase*.py

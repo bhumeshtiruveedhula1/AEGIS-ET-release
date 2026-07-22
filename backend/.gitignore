@@ -1,0 +1,144 @@
+# =============================================================================
+# CyberShield — .gitignore
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.whl
+pip-wheel-metadata/
+share/python-wheels/
+MANIFEST
+
+# ---------------------------------------------------------------------------
+# Virtual Environments
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+ENV/
+env/
+.env
+env.bak/
+venv.bak/
+
+# ---------------------------------------------------------------------------
+# Environment Variables (NEVER commit secrets)
+# ---------------------------------------------------------------------------
+.env
+.env.local
+.env.staging
+.env.production
+*.secret
+
+# ---------------------------------------------------------------------------
+# IDE & Editor
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.ropeproject/
+
+# ---------------------------------------------------------------------------
+# Testing & Coverage
+# ---------------------------------------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+reports/coverage/
+.tox/
+.nox/
+*.cover
+nosetests.xml
+coverage.xml
+
+# ---------------------------------------------------------------------------
+# Type Checking
+# ---------------------------------------------------------------------------
+.mypy_cache/
+.pytype/
+.pyre/
+
+# ---------------------------------------------------------------------------
+# Data & Model Artifacts (large binary files)
+# ---------------------------------------------------------------------------
+data/raw/
+data/normalized/
+*.jsonl
+!data/attack_reference/*.json
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.onnx
+# Allow the trained model artifacts for this project (bind-mounted into
+# Docker — required for a fresh clone to produce a working container).
+# The main model is ~3.4MB (no LFS configured); calibrator is <1KB.
+!models/isolation_forest_*.pkl
+!models/isolation_forest_*.json
+
+# ---------------------------------------------------------------------------
+# Reports (generated, not source-controlled)
+# ---------------------------------------------------------------------------
+reports/*.json
+reports/*.html
+reports/*.pdf
+!reports/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Docker
+# ---------------------------------------------------------------------------
+# .dockerignore is tracked — it controls build context exclusions and is
+# part of the repo's Docker setup.
+
+# ---------------------------------------------------------------------------
+# Logs
+# ---------------------------------------------------------------------------
+*.log
+logs/
+*.out
+
+# ---------------------------------------------------------------------------
+# Jupyter Notebooks (outputs stripped separately, keep .ipynb sources)
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ---------------------------------------------------------------------------
+# OS-specific
+# ---------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Temporary / scratch files
+# ---------------------------------------------------------------------------
+tmp/
+scratch/
+*.tmp
+*.bak
+*.orig
