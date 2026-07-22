@@ -1,8 +1,8 @@
-{
+﻿{
   "profile_id": "d6b71c13-79cb-4e6d-b046-ae9841c8109a",
   "baseline_version": "1.0.0",
   "built_at": "2026-07-11T12:16:25.095219+00:00",
-  "source_file": "C:\\Users\\bhumeshjyothi\\Desktop\\cyber-et\\cybershield\\data\\normalized\\normalized_events.jsonl",
+  "source_file": "data/normalized/normalized_events.jsonl",
   "total_events_processed": 1000,
   "entities": {
     "user__svc-iis": {
