@@ -26,7 +26,7 @@ ml-lab/            Isolation Forest training, isotonic calibration, SHAP explain
 cd backend
 cp .env.example .env          # Windows: Copy-Item .env.example .env
 pip install -r requirements.txt
-python -m uvicorn cybershield.api.main:app --host 0.0.0.0 --port 8000 --reload
+python -m uvicorn backend.api.app:create_app --factory --host 0.0.0.0 --port 8000 --reload
 ```
 
 ### 2 — Frontend
@@ -84,3 +84,4 @@ AEGIS-ET/
 ## Team
 
 Built for the Economic Times Hackathon 2026.
+
