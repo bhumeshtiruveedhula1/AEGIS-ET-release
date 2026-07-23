@@ -1,4 +1,4 @@
-#!/bin/bash
+﻿#!/bin/bash
 set -euo pipefail
 CONTAINER_NAME="domain-controller"
 LOG_PATH="${DT_LOG_PATH:-/logs/domain_controller.jsonl}"

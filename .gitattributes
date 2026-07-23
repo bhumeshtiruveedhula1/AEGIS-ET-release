@@ -1,0 +1,16 @@
+﻿# Enforce LF for all shell scripts and Python files (Linux containers need LF)
+*.sh    text eol=lf
+*.py    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.env   text eol=lf
+*.toml  text eol=lf
+
+# Binary files — no conversion
+*.pkl   binary
+*.png   binary
+*.jpg   binary
+*.webp  binary
